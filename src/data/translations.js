@@ -1,0 +1,123 @@
+export const uiText = {
+  nav: {
+    home: { en: 'Home', ta: 'முகப்பு' },
+    about: { en: 'About Us', ta: 'எங்களைப் பற்றி' },
+    packages: { en: 'Tour Packages', ta: 'சுற்றுலா தொகுப்புகள்' },
+    vehicles: { en: 'Vehicles', ta: 'வாகனங்கள்' },
+    gallery: { en: 'Gallery', ta: 'கேலரி' },
+    reviews: { en: 'Reviews', ta: 'மதிப்புரைகள்' },
+    offers: { en: 'Offers', ta: 'சலுகைகள்' },
+    contact: { en: 'Contact Us', ta: 'தொடர்பு கொள்ள' },
+  },
+  buttons: {
+    bookTrip: { en: 'Book Your Trip', ta: 'பயணத்தை முன்பதிவு செய்க' },
+    whatsappNow: { en: 'WhatsApp Now', ta: 'வாட்ஸ்அப் செய்யவும்' },
+    callNow: { en: 'Call Now', ta: 'அழைக்கவும்' },
+    enquireNow: { en: 'Enquire Now', ta: 'விசாரிக்கவும்' },
+    enquireRental: { en: 'Enquire for Rental', ta: 'வாடகைக்கு விசாரிக்கவும்' },
+    viewDetails: { en: 'View Details', ta: 'விவரங்களைப் பார்க்க' },
+    viewAllServices: { en: 'Explore All 21 Services', ta: 'அனைத்து 21 சேவைகளையும் பார்க்க' },
+    viewAllPackages: { en: 'View All Tour Packages', ta: 'அனைத்து தொகுப்புகளையும் பார்க்க' },
+    viewAllVehicles: { en: 'Explore Complete 10-Vehicle Fleet', ta: 'அனைத்து 10 வாகனங்களையும் பார்க்க' },
+    viewGallery: { en: 'Open Full Gallery', ta: 'முழு கேலரியைப் பார்க்க' },
+    viewAllReviews: { en: 'View All Reviews', ta: 'அனைத்து மதிப்புரைகளையும் பார்க்க' },
+    googleReviews: { en: 'Google Reviews', ta: 'கூகுள் மதிப்புரைகள்' },
+    getDirections: { en: 'Get Directions on Google Maps', ta: 'கூகுள் மேப்பில் வழி பார்க்க' },
+    submitEnquiry: { en: 'Submit Trip Enquiry', ta: 'பயண விசாரணையை சமர்ப்பிக்கவும்' },
+    sendViaWhatsapp: { en: 'Send Enquiry on WhatsApp', ta: 'வாட்ஸ்அப்பில் விசாரணையை அனுப்பவும்' },
+    close: { en: 'Close', ta: 'மூடு' },
+  },
+  sections: {
+    ratingBadge: {
+      en: '4.9 ★★★★★ | 313 Google Reviews',
+      ta: '4.9 ★★★★★ | 313 கூகுள் மதிப்புரைகள்',
+    },
+    aboutEyebrow: { en: 'About Shree Sai Tourism', ta: 'ஸ்ரீ சாய் டூரிசம் பற்றி' },
+    aboutTitle: {
+      en: 'Safe, Comfortable & Reliable Travel From Thiruvarur',
+      ta: 'திருவாரூரிலிருந்து பாதுகாப்பான, வசதியான மற்றும் நம்பகமான பயணம்',
+    },
+    servicesEyebrow: { en: 'Our Services', ta: 'எங்கள் சேவைகள்' },
+    servicesTitle: {
+      en: 'Complete Travel, Tour & Vehicle Solutions',
+      ta: 'முழுமையான சுற்றுலா மற்றும் வாகன வாடகை சேவைகள்',
+    },
+    packagesEyebrow: { en: 'Tour Packages', ta: 'சுற்றுலா தொகுப்புகள்' },
+    packagesTitle: {
+      en: 'Curated Tamil Nadu & South India Journeys',
+      ta: 'தமிழ்நாடு மற்றும் தென்னிந்திய சிறப்பு சுற்றுலாக்கள்',
+    },
+    vehiclesEyebrow: { en: 'Our Vehicle Fleet', ta: 'எங்கள் வாகனப் பிரிவு' },
+    vehiclesTitle: {
+      en: '10 Well-Maintained Vehicles For Every Group Size',
+      ta: 'அனைத்து குழுக்களுக்கும் ஏற்ற 10 தரமான வாகனங்கள்',
+    },
+    galleryEyebrow: { en: 'Photo Gallery', ta: 'புகைப்பட கேலரி' },
+    galleryTitle: {
+      en: 'Glimpses of Our Fleet & Destinations',
+      ta: 'எங்கள் வாகனங்கள் மற்றும் சுற்றுலா தலங்களின் காட்சிகள்',
+    },
+    reviewsEyebrow: { en: 'Customer Trust', ta: 'வாடிக்கையாளர் நம்பிக்கை' },
+    reviewsTitle: {
+      en: 'Trusted by Travellers on Google',
+      ta: 'கூகுளில் பயணிகளின் நம்பிக்கையைப் பெற்ற சேவை',
+    },
+    offersEyebrow: { en: 'Special Offers', ta: 'சிறப்பு சலுகைகள்' },
+    offersTitle: {
+      en: 'Custom Travel Plans & Group Assistance',
+      ta: 'பிரத்யேக பயணத் திட்டங்கள் & குழு சேவைகள்',
+    },
+    faqEyebrow: { en: 'Frequently Asked Questions', ta: 'அடிக்கடி கேட்கப்படும் கேள்விகள்' },
+    faqTitle: {
+      en: 'Everything You Need to Know Before Travelling',
+      ta: 'பயணத்திற்கு முன் நீங்கள் அறிய வேண்டிய தகவல்கள்',
+    },
+    enquiryEyebrow: { en: 'Online Trip Enquiry', ta: 'ஆன்லைன் பயண விசாரணை' },
+    enquiryTitle: {
+      en: 'Plan Your Journey With Shree Sai Tourism',
+      ta: 'ஸ்ரீ சாய் டூரிசத்துடன் உங்கள் பயணத்தைத் திட்டமிடுங்கள்',
+    },
+    contactEyebrow: { en: 'Visit Or Reach Us', ta: 'எங்களைத் தொடர்பு கொள்ள' },
+    contactTitle: {
+      en: 'Thiruvarur Travel Desk & Directions',
+      ta: 'திருவாரூர் அலுவலக முகவரி மற்றும் தொடர்பு விவரங்கள்',
+    },
+  },
+  form: {
+    customerName: { en: 'Customer Name', ta: 'வாடிக்கையாளர் பெயர்' },
+    mobileNumber: { en: 'Mobile Number', ta: 'அலைபேசி எண்' },
+    pickupLocation: { en: 'Pickup Location', ta: 'புறப்படும் இடம்' },
+    destination: { en: 'Destination', ta: 'செல்ல வேண்டிய இடம்' },
+    travelDate: { en: 'Travel Date', ta: 'பயணத் தேதி' },
+    returnDate: { en: 'Return Date', ta: 'திரும்பும் தேதி' },
+    passengers: { en: 'Number of Passengers', ta: 'பயணிகள் எண்ணிக்கை' },
+    preferredVehicle: { en: 'Preferred Vehicle', ta: 'விரும்பும் வாகனம்' },
+    requirements: { en: 'Additional Requirements', ta: 'கூடுதல் தேவைகள்' },
+    anyVehicle: { en: 'Any / Need Suggestion', ta: 'ஏதேனும் ஒன்று / ஆலோசனை தேவை' },
+    enquiryNote: {
+      en: 'Note: Submitting this form sends a trip enquiry, not an instant confirmed booking. Our team will manually verify vehicle availability and confirm with you.',
+      ta: 'குறிப்பு: இது ஒரு பயண விசாரணை மட்டுமே, உடனடி உறுதிப்படுத்தப்பட்ட முன்பதிவு அல்ல. எங்கள் குழு வாகன இருப்பை சரிபார்த்து உங்களைத் தொடர்பு கொண்டு உறுதிப்படுத்தும்.',
+    },
+    successTitle: {
+      en: 'Trip Enquiry Prepared Successfully!',
+      ta: 'உங்கள் பயண விசாரணை வெற்றிகரமாகத் தயாரிக்கப்பட்டது!',
+    },
+    successBody: {
+      en: 'Thank you for contacting Shree Sai Tourism. Please click below to send these details directly to our WhatsApp desk for quick availability confirmation.',
+      ta: 'ஸ்ரீ சாய் டூரிசத்தைத் தொடர்பு கொண்டதற்கு நன்றி. விரைவான உறுதிப்படுத்தலுக்கு கீழே உள்ள பொத்தானை அழுத்தி வாட்ஸ்அப்பில் அனுப்பவும்.',
+    },
+  },
+  footer: {
+    intro: {
+      en: 'Shree Sai Tourism is a Thiruvarur-based travel agency offering reliable vehicle rentals, family tours, temple circuits, airport taxis, and group travel coordination across South India.',
+      ta: 'ஸ்ரீ சாய் டூரிசம் திருவாரூரை மையமாகக் கொண்டு வாகன வாடகை, குடும்ப சுற்றுலா, ஆலயப் பயணங்கள், விமான நிலைய டாக்ஸி மற்றும் குழுப் பயண சேவைகளை வழங்கும் நம்பகமான நிறுவனமாகும்.',
+    },
+    quickLinks: { en: 'Quick Links', ta: 'விரைவு இணைப்புகள்' },
+    popularServices: { en: 'Core Services', ta: 'முக்கிய சேவைகள்' },
+    contactInfo: { en: 'Contact Details', ta: 'தொடர்பு விவரங்கள்' },
+    rights: {
+      en: 'All rights reserved.',
+      ta: 'அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.',
+    },
+  },
+};

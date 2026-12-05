@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0B192C;
+  --color-navy-light: #132743;
+  --color-gold: #D4AF37;
+  --color-gold-hover: #B89323;
+  --color-gold-soft: #FBF6E6;
+  --color-surface: #F5F6F8;
+  --color-ink: #172033;
+  --color-muted: #526077;
+  --font-sans: 'Poppins', 'Noto Sans Tamil', system-ui, -apple-system, sans-serif;
+  --font-tamil: 'Noto Sans Tamil', 'Poppins', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: #ffffff;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  [data-lang="ta"] {
+    font-family: var(--font-tamil);
+  }
+}
+
+.luxury-shadow {
+  box-shadow: 0 12px 35px -10px rgba(11, 25, 44, 0.12);
+}
+
+.gold-divider {
+  height: 3px;
+  width: 64px;
+  background: linear-gradient(90deg, #D4AF37 0%, #E7CA6A 100%);
+  border-radius: 9999px;
+}
